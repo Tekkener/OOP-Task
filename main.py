@@ -118,9 +118,9 @@ def main():
             
             if selected_item:
                 order.add_item(selected_item)
-                print(f"✅ Successfully added '{selected_item.name}' to your order.")
+                print(f"Successfully added '{selected_item.name}' to your order.")
             else:
-                print("❌ Error: Invalid Item ID. Please check the menu and try again.")
+                print("Error: Invalid Item ID. Please check the menu and try again.")
                 
         elif choice == '3':
             print("\n--- Current Order Items ---")
@@ -132,7 +132,7 @@ def main():
                     
         elif choice == '4':
             if not order.items:
-                print("\n❌ Cannot print a receipt for an empty order.")
+                print("\nCannot print a receipt for an empty order.")
             else:
                 order.print_receipt()
                 order = CustomerOrder()  
@@ -142,7 +142,7 @@ def main():
             break
             
         else:
-            print("\n❌ Invalid input. Please just type a number from 1 to 5.")
+            print("\nInvalid input. Please just type a number from 1 to 5.")
 
 if __name__ == "__main__":
     main()
